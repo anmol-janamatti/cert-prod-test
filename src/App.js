@@ -16,6 +16,12 @@ function App() {
     try {
       const response = await fetch(
         `https://579kjs1t4j.execute-api.us-east-1.amazonaws.com/prod/verify/${certId.toUpperCase()}`
+         {
+    headers: {
+      "x-api-key":
+        process.env.REACT_APP_lambda_api_key
+    }
+  }
       );
 
       const data = await response.json();
