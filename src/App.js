@@ -14,6 +14,7 @@ function App() {
     setResult(null);
 
     try {
+      console.log(process.env.REACT_APP_lambda_api_key);
       const response = await fetch(
         `https://579kjs1t4j.execute-api.us-east-1.amazonaws.com/prod/verify/${certId.toUpperCase()}`,
          {
